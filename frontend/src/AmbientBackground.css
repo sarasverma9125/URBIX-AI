@@ -1,0 +1,86 @@
+
+.ambient-background {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  background: #070d19;
+}
+
+.ambient-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(56, 139, 253, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 139, 253, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.ambient-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.16;
+  animation: ambient-float 12s ease-in-out infinite alternate;
+}
+
+.ambient-glow-one {
+  top: -220px;
+  left: -120px;
+  background: #087bff;
+}
+
+.ambient-glow-two {
+  right: -180px;
+  bottom: -250px;
+  background: #00d5ff;
+  animation-delay: -5s;
+}
+
+.ambient-particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #56caff;
+  opacity: 0.45;
+  box-shadow: 0 0 12px #56caff;
+  animation: particle-drift 8s ease-in-out infinite alternate;
+}
+
+@keyframes ambient-float {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(50px, 35px, 0) scale(1.15);
+  }
+}
+
+@keyframes particle-drift {
+  from {
+    transform: translateY(0);
+    opacity: 0.2;
+  }
+  to {
+    transform: translateY(-35px);
+    opacity: 0.65;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-background {
+    display: none;
+  }
+
+  .ambient-glow,
+  .ambient-particle {
+    animation: none;
+  }
+}

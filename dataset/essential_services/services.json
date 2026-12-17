@@ -1,0 +1,63 @@
+
+{
+  "data_mode": "simulated",
+  "city": "URBIX Demo City",
+  "services": [
+    {
+      "id": "H001",
+      "name": "Central City Hospital",
+      "type": "hospital",
+      "location": [28.3671, 79.4301],
+      "importance": "critical",
+      "access_radius": 500
+    },
+    {
+      "id": "H002",
+      "name": "North Care Hospital",
+      "type": "hospital",
+      "location": [28.3751, 79.4401],
+      "importance": "critical",
+      "access_radius": 500
+    },
+    {
+      "id": "S001",
+      "name": "Central Public School",
+      "type": "school",
+      "location": [28.3680, 79.4310],
+      "importance": "high",
+      "access_radius": 300
+    },
+    {
+      "id": "F001",
+      "name": "Central Fire Station",
+      "type": "fire_station",
+      "location": [28.3665, 79.4295],
+      "importance": "critical",
+      "access_radius": 500
+    },
+    {
+      "id": "H003",
+      "name": "South Medical Centre",
+      "type": "hospital",
+      "location": [28.3501, 79.4251],
+      "importance": "critical",
+      "access_radius": 500
+    },
+    {
+      "id": "S002",
+      "name": "East Public School",
+      "type": "school",
+      "location": [28.3602, 79.4501],
+      "importance": "high",
+      "access_radius": 300
+    },
+    {
+      "id": "F002",
+      "name": "North Fire Station",
+      "type": "fire_station",
+      "location": [28.3748, 79.4398],
+      "importance": "critical",
+      "access_radius": 500
+    }
+  ]
+}

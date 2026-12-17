@@ -1,0 +1,309 @@
+﻿{
+  "type": "FeatureCollection",
+  "name": "URBIX Demo City Infrastructure",
+  "metadata": {
+    "data_mode": "simulated",
+    "description": "Synthetic demonstration geometry. Not verified real-world infrastructure."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RD001",
+        "name": "Central Avenue Road Repair",
+        "department": "Roads",
+        "feature_type": "road",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4260, 28.3645],
+          [79.4280, 28.3655],
+          [79.4300, 28.3670],
+          [79.4330, 28.3685],
+          [79.4360, 28.3695]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "WP001",
+        "name": "Central Water Pipeline",
+        "department": "Water",
+        "feature_type": "water_pipeline",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4250, 28.3660],
+          [79.4275, 28.3665],
+          [79.4302, 28.3672],
+          [79.4330, 28.3690],
+          [79.4370, 28.3700]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EL001",
+        "name": "Central Electricity Upgrade",
+        "department": "Electricity",
+        "feature_type": "electricity_cable",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4320, 28.3670],
+          [79.4335, 28.3685],
+          [79.4350, 28.3700],
+          [79.4370, 28.3720]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DR001",
+        "name": "North Drainage Improvement",
+        "department": "Drainage",
+        "feature_type": "drainage",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4360, 28.3720],
+          [79.4380, 28.3735],
+          [79.4400, 28.3750],
+          [79.4420, 28.3770],
+          [79.4440, 28.3780]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RD002",
+        "name": "North Road Widening",
+        "department": "Roads",
+        "feature_type": "road",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4370, 28.3730],
+          [79.4390, 28.3740],
+          [79.4402, 28.3752],
+          [79.4420, 28.3770],
+          [79.4450, 28.3790]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "WP002",
+        "name": "East Water Network",
+        "department": "Water",
+        "feature_type": "water_pipeline",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4450, 28.3570],
+          [79.4470, 28.3590],
+          [79.4500, 28.3600],
+          [79.4530, 28.3615],
+          [79.4550, 28.3640]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EL002",
+        "name": "East Power Cable Installation",
+        "department": "Electricity",
+        "feature_type": "electricity_cable",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4470, 28.3570],
+          [79.4485, 28.3590],
+          [79.4502, 28.3603],
+          [79.4520, 28.3620],
+          [79.4540, 28.3640]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RD003",
+        "name": "South Ring Road",
+        "department": "Roads",
+        "feature_type": "road",
+        "status": "active"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4170, 28.3470],
+          [79.4210, 28.3485],
+          [79.4250, 28.3500],
+          [79.4290, 28.3515],
+          [79.4330, 28.3530]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DR002",
+        "name": "South Drainage Pipeline",
+        "department": "Drainage",
+        "feature_type": "drainage",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4190, 28.3480],
+          [79.4220, 28.3490],
+          [79.4252, 28.3502],
+          [79.4280, 28.3510],
+          [79.4310, 28.3525]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "WP003",
+        "name": "West Water Maintenance",
+        "department": "Water",
+        "feature_type": "water_pipeline",
+        "status": "planned"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [79.4060, 28.3780],
+          [79.4080, 28.3790],
+          [79.4100, 28.3800],
+          [79.4130, 28.3810],
+          [79.4150, 28.3820]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "BL001",
+        "name": "Central Commercial Building",
+        "department": "Buildings",
+        "feature_type": "building",
+        "status": "existing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [79.4290, 28.3680],
+          [79.4298, 28.3680],
+          [79.4298, 28.3686],
+          [79.4290, 28.3686],
+          [79.4290, 28.3680]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "BL002",
+        "name": "North Residential Block",
+        "department": "Buildings",
+        "feature_type": "building",
+        "status": "existing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [79.4390, 28.3755],
+          [79.4398, 28.3755],
+          [79.4398, 28.3762],
+          [79.4390, 28.3762],
+          [79.4390, 28.3755]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "BL003",
+        "name": "East Office Complex",
+        "department": "Buildings",
+        "feature_type": "building",
+        "status": "existing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [79.4490, 28.3600],
+          [79.4498, 28.3600],
+          [79.4498, 28.3607],
+          [79.4490, 28.3607],
+          [79.4490, 28.3600]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "BL004",
+        "name": "South Residential Building",
+        "department": "Buildings",
+        "feature_type": "building",
+        "status": "existing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [79.4240, 28.3500],
+          [79.4248, 28.3500],
+          [79.4248, 28.3507],
+          [79.4240, 28.3507],
+          [79.4240, 28.3500]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "BL005",
+        "name": "West Utility Building",
+        "department": "Buildings",
+        "feature_type": "building",
+        "status": "existing"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [79.4090, 28.3795],
+          [79.4098, 28.3795],
+          [79.4098, 28.3802],
+          [79.4090, 28.3802],
+          [79.4090, 28.3795]
+        ]]
+      }
+    }
+  ]
+}
